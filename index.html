@@ -3,209 +3,187 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2f2f7">
     <meta name="color-scheme" content="light dark">
-    <title>Pandaware LLC | Software Automation and Custom Tools</title>
     <meta
       name="description"
-      content="Pandaware LLC builds software automation, custom tools, and automated testing systems for software teams."
+      content="Pandaware LLC builds practical software, automation, and focused digital tools."
     >
-    <link rel="icon" href="assets/images/favicon.png" type="image/png">
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-    <link
-      rel="preload"
-      href="assets/fonts/fredoka/Fredoka-variable.ttf?v=2"
-      as="font"
-      type="font/ttf"
-      crossorigin
-    >
+    <link rel="icon" href="assets/images/favicon.png" type="image/png">
     <link rel="stylesheet" href="styles.css">
+    <title>Pandaware LLC | Software, automation, and tools</title>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Pandaware home">
-        <span class="brand-mark" aria-hidden="true">
-          <span></span>
-        </span>
-        <span>Pandaware</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#services">Services</a>
-        <a href="#research">Research</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <div class="site-shell site-header-inner">
+        <a class="brand" href="#home" aria-label="Pandaware home">
+          <img class="brand-icon" src="assets/images/favicon.svg" alt="">
+          <span>Pandaware LLC</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#project">ProteinMate</a>
+          <a href="mailto:contact@pandaware.us">Contact</a>
+        </nav>
+      </div>
     </header>
 
     <main>
-      <section class="hero" id="home" aria-labelledby="hero-title">
-        <img
-          class="hero-image"
-          src="assets/images/pandaware-hero.png"
-          alt="A black and white software automation workspace with panda-inspired rounded forms."
-        >
+      <section class="site-shell landing" id="home" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">Software Automation | Custom Tools | Automated Testing</p>
-          <h1 id="hero-title">Pandaware LLC</h1>
-          <p class="hero-lede">
-            We build practical automation for software teams: tools that fit the workflow,
-            delivery systems that remove repetitive work, and test infrastructure that keeps
-            the gains honest.
-          </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button button-primary" href="#contact">Start a project</a>
-            <a class="button button-secondary" href="#services">View services</a>
+          <p class="eyebrow">Independent software company</p>
+          <h1 id="hero-title" class="hero-brand">
+            <img src="assets/images/favicon.svg" alt="" width="72" height="72">
+            <span>Pandaware</span>
+          </h1>
+          <div class="hero-lede">
+            <p>Practical software, automation, and focused tools for real workflows.</p>
+            <p>We build useful systems with thoughtful product design and disciplined engineering.</p>
           </div>
-        </div>
-      </section>
 
-      <section class="section section-intro" aria-labelledby="overview-title">
-        <div class="section-inner intro-grid">
-          <div>
-            <p class="eyebrow">Corporate software, sharper leverage</p>
-            <h2 id="overview-title">Automation expertise for teams that need results.</h2>
-          </div>
-          <p class="large-text">
-            Pandaware focuses on the useful edge of automation: development workflows,
-            internal tools, repeatable verification, and measured process improvement. We
-            pair modern AI assistance with engineering discipline so teams can move faster
-            without losing control.
-          </p>
-        </div>
-      </section>
-
-      <section class="section section-services" id="services" aria-labelledby="services-title">
-        <div class="section-inner">
-          <div class="section-heading">
-            <p class="eyebrow">Services</p>
-            <h2 id="services-title">Focused work for automated software delivery.</h2>
-            <p>
-              Automation may use scripts, integrations, testing systems, or AI where it
-              genuinely helps the workflow.
+          <article class="project-summary" id="project" aria-labelledby="proteinmate-title">
+            <div class="project-heading">
+              <picture class="project-icon">
+                <source
+                  media="(prefers-color-scheme: dark)"
+                  srcset="assets/images/proteinmate/icon-dark.png"
+                >
+                <img
+                  src="assets/images/proteinmate/icon-light.png"
+                  alt=""
+                  width="56"
+                  height="56"
+                >
+              </picture>
+              <div>
+                <p class="project-kicker">Pandaware project</p>
+                <h2 id="proteinmate-title">ProteinMate</h2>
+              </div>
+            </div>
+            <p class="project-description">
+              Track protein and calories across iPhone, iPad, and Apple Watch with Apple Health,
+              widgets, and reusable food templates.
             </p>
-          </div>
-
-          <div class="service-grid">
-            <article class="service-card">
-              <span class="service-number">01</span>
-              <h3>Automation-based software development</h3>
-              <p>
-                Production software built with clear architecture, careful review, useful
-                automation, and maintainable implementation practices.
-              </p>
-            </article>
-
-            <article class="service-card">
-              <span class="service-number">02</span>
-              <h3>Custom workflow tools</h3>
-              <p>
-                Internal assistants, automation pipelines, codebase-aware utilities, and
-                workflow tools shaped around your actual team and systems.
-              </p>
-            </article>
-
-            <article class="service-card">
-              <span class="service-number">03</span>
-              <h3>Automation training</h3>
-              <p>
-                Practical enablement for software teams using automation in code, testing,
-                refactoring, documentation, and game development workflows.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-research" id="research" aria-labelledby="research-title">
-        <div class="section-inner research-layout">
-          <div class="section-heading">
-            <p class="eyebrow">Automation impact and research</p>
-            <h2 id="research-title">The force multiplier is real when it is measured.</h2>
-            <p>
-              Automation produces its best returns when paired with testing, review, and
-              feedback loops. Pandaware treats automated testing as the multiplier for the
-              multiplier: it lets teams change more code with less fear.
-            </p>
-          </div>
-
-          <div class="metric-list" aria-label="Research-backed automation impact notes">
-            <article class="metric">
-              <strong>$2.6T-$4.4T</strong>
-              <span>
-                McKinsey's estimate for generative AI's potential annual economic impact
-                across analyzed use cases, much of it tied to automating knowledge work.
-              </span>
-              <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier">
-                McKinsey report
-              </a>
-            </article>
-
-            <article class="metric">
-              <strong>55% faster</strong>
-              <span>
-                GitHub's controlled study result for developers completing a coding task
-                with automation-oriented pair-programming assistance.
-              </span>
-              <a href="https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/">
-                GitHub research
-              </a>
-            </article>
-
-            <article class="metric">
-              <strong>Testing first</strong>
-              <span>
-                DORA research consistently connects modern delivery practices, including
-                test automation, with stronger software delivery performance.
-              </span>
-              <a href="https://dora.dev/research/">
-                DORA research
-              </a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-contact" id="contact" aria-labelledby="contact-title">
-        <div class="section-inner contact-layout">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2 id="contact-title">Tell us what you want to automate.</h2>
-            <p class="large-text">
-              Send a project note for pricing, feasibility, or a focused implementation
-              sprint.
-            </p>
-          </div>
-
-          <aside class="contact-note" aria-label="Contact details">
-            <strong>Project fit</strong>
-            <p>
-              Automation pipelines, developer tooling, testing systems, software delivery
-              workflows, and training for teams adopting AI-assisted development.
-            </p>
-            <details class="contact-reveal">
-              <summary class="contact-summary">Contact Us</summary>
-              <img
-                class="contact-address-image"
-                src="assets/images/contact-address.png"
-                alt="Project inquiry address image"
-                width="760"
-                height="156"
+            <div class="project-actions">
+              <a class="button button-primary" href="https://proteinmate.app">Visit ProteinMate</a>
+              <a
+                class="app-store-badge-link"
+                href="https://apps.apple.com/app/id6803874677"
+                aria-label="Download ProteinMate on the App Store"
               >
-              <p class="contact-reveal-note">Use the address shown above for project inquiries.</p>
-            </details>
-          </aside>
+                <img
+                  class="app-store-badge"
+                  src="assets/images/proteinmate/download-on-the-app-store-badge.svg"
+                  alt="Download on the App Store"
+                  width="135"
+                  height="40"
+                >
+              </a>
+            </div>
+          </article>
         </div>
+
+        <fieldset class="shot-picker">
+          <legend class="visually-hidden">ProteinMate app screens</legend>
+          <input class="shot-input" type="radio" name="screen" id="shot-today" checked>
+          <input class="shot-input" type="radio" name="screen" id="shot-settings">
+          <input class="shot-input" type="radio" name="screen" id="shot-watch">
+          <input class="shot-input" type="radio" name="screen" id="shot-complication">
+
+          <div class="shot-tabs" aria-label="Choose a ProteinMate screen">
+            <label for="shot-today">Today</label>
+            <label for="shot-settings">Settings</label>
+            <label for="shot-watch">Apple Watch</label>
+            <label for="shot-complication">Watch complication</label>
+          </div>
+
+          <div class="shot-stage">
+            <div class="shot-arrows shot-arrows-today">
+              <label class="shot-arrow shot-arrow-previous" for="shot-complication">
+                <span class="visually-hidden">Show previous screenshot: Watch complication</span>
+              </label>
+              <label class="shot-arrow shot-arrow-next" for="shot-settings">
+                <span class="visually-hidden">Show next screenshot: Settings</span>
+              </label>
+            </div>
+            <div class="shot-arrows shot-arrows-settings">
+              <label class="shot-arrow shot-arrow-previous" for="shot-today">
+                <span class="visually-hidden">Show previous screenshot: Today</span>
+              </label>
+              <label class="shot-arrow shot-arrow-next" for="shot-watch">
+                <span class="visually-hidden">Show next screenshot: Apple Watch</span>
+              </label>
+            </div>
+            <div class="shot-arrows shot-arrows-watch">
+              <label class="shot-arrow shot-arrow-previous" for="shot-settings">
+                <span class="visually-hidden">Show previous screenshot: Settings</span>
+              </label>
+              <label class="shot-arrow shot-arrow-next" for="shot-complication">
+                <span class="visually-hidden">Show next screenshot: Watch complication</span>
+              </label>
+            </div>
+            <div class="shot-arrows shot-arrows-complication">
+              <label class="shot-arrow shot-arrow-previous" for="shot-watch">
+                <span class="visually-hidden">Show previous screenshot: Apple Watch</span>
+              </label>
+              <label class="shot-arrow shot-arrow-next" for="shot-today">
+                <span class="visually-hidden">Show next screenshot: Today</span>
+              </label>
+            </div>
+
+            <figure class="shot-panel shot-panel-today">
+              <img
+                src="assets/images/proteinmate/today.jpeg"
+                alt="ProteinMate Today dashboard with calorie and protein progress rings, an add button, and bottom navigation."
+                width="360"
+                height="780"
+              >
+              <figcaption>Today · daily dashboard</figcaption>
+            </figure>
+
+            <figure class="shot-panel shot-panel-settings">
+              <img
+                src="assets/images/proteinmate/settings.jpeg"
+                alt="ProteinMate Settings screen with active protein and calorie goal controls."
+                width="360"
+                height="780"
+              >
+              <figcaption>Settings</figcaption>
+            </figure>
+
+            <figure class="shot-panel shot-panel-watch">
+              <img
+                src="assets/images/proteinmate/watch.jpeg"
+                alt="ProteinMate Apple Watch Today screen showing calorie and protein rings and current values."
+                width="360"
+                height="780"
+              >
+              <figcaption>Apple Watch · Today</figcaption>
+            </figure>
+
+            <figure class="shot-panel shot-panel-complication">
+              <img
+                src="assets/images/proteinmate/watch-complication.jpeg"
+                alt="Apple Watch face with ProteinMate calorie and protein progress complications."
+                width="360"
+                height="780"
+              >
+              <figcaption>Apple Watch · complication</figcaption>
+            </figure>
+          </div>
+        </fieldset>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div>
-        <strong>Pandaware LLC</strong>
-        <span>Software Automation | Custom Tools | Automated Testing</span>
+      <div class="site-shell footer-inner">
+        <span>© 2026 Pandaware LLC</span>
+        <span class="footer-tagline">Software · automation · focused tools</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="https://proteinmate.app">ProteinMate</a>
+          <a href="mailto:contact@pandaware.us">contact@pandaware.us</a>
+        </nav>
       </div>
-      <address>
-        30 N Gould St Ste N<br>
-        Sheridan, WY 82801<br>
-        United States
-      </address>
     </footer>
   </body>
 </html>
