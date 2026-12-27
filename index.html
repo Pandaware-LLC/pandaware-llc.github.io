@@ -2,187 +2,430 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f2f2f7">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
     <meta
       name="description"
-      content="Pandaware LLC builds practical software, automation, and focused digital tools."
+      content="Pandaware LLC engineers infrastructure, merchant integrations, MCP 2.0 security, and testing for agentic checkout."
     >
-    <link rel="icon" href="assets/images/favicon.png?v=0ebd5ac2" type="image/png">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Pandaware LLC">
+    <meta name="format-detection" content="telephone=no">
+    <link rel="canonical" href="https://pandaware.us/">
+
+    <!-- Icons -->
+    <link rel="icon" href="assets/images/favicon.png?v=0ebd5ac2" type="image/png" sizes="256x256">
+    <link rel="apple-touch-icon" href="assets/images/favicon.png?v=0ebd5ac2">
+
+    <!-- Open Graph & Twitter Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pandaware LLC">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://pandaware.us/">
+    <meta property="og:title" content="Pandaware LLC — Agentic Checkout Infrastructure">
+    <meta
+      property="og:description"
+      content="Protocols, merchant integrations, MCP 2.0 security, and testing pipelines for agentic checkout."
+    >
+    <meta property="og:image" content="https://pandaware.us/assets/images/favicon.png?v=0ebd5ac2">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="256">
+    <meta property="og:image:height" content="256">
+    <meta property="og:image:alt" content="Pandaware LLC panda logo">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Pandaware LLC — Agentic Checkout Infrastructure">
+    <meta
+      name="twitter:description"
+      content="Protocols, merchant integrations, MCP 2.0 security, and testing pipelines for agentic checkout."
+    >
+    <meta name="twitter:image" content="https://pandaware.us/assets/images/favicon.png?v=0ebd5ac2">
+
+    <!-- Preloaded self-hosted variable fonts -->
+    <link rel="preload" href="assets/fonts/geist/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/geist/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("pandaware-theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.setAttribute("data-theme", saved);
+            var hex = saved === "dark" ? "#000000" : "#ffffff";
+            var metas = document.querySelectorAll('meta[name="theme-color"]');
+            for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", hex);
+          }
+        } catch (_) {}
+      })();
+    </script>
     <link rel="stylesheet" href="styles.css">
-    <title>Pandaware LLC | Software, automation, and tools</title>
+    <title>Pandaware LLC — Agentic Checkout Infrastructure</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Pandaware LLC",
+        "url": "https://pandaware.us/",
+        "logo": "https://pandaware.us/assets/images/favicon.png?v=0ebd5ac2",
+        "email": "contact@pandaware.us",
+        "description": "Pandaware LLC engineers infrastructure, merchant integrations, MCP 2.0 security, and testing for agentic checkout.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "30 N Gould St Ste N",
+          "addressLocality": "Sheridan",
+          "addressRegion": "WY",
+          "postalCode": "82801",
+          "addressCountry": "US"
+        }
+      }
+    </script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
     <header class="site-header">
-      <div class="site-shell site-header-inner">
-        <a class="brand" href="#home" aria-label="Pandaware home">
-          <img class="brand-icon" src="assets/images/favicon.png?v=0ebd5ac2" alt="" width="36" height="36">
+      <div class="shell header-inner">
+        <a class="brand" href="#main-content" aria-label="Pandaware LLC home">
+          <img
+            class="brand-icon"
+            src="assets/images/favicon.png?v=0ebd5ac2"
+            alt=""
+            width="28"
+            height="28"
+          >
           <span>Pandaware LLC</span>
         </a>
-        <nav class="site-nav" aria-label="Primary navigation">
-          <a href="#project">ProteinMate</a>
-          <a href="mailto:contact@pandaware.us">Contact</a>
-        </nav>
+
+        <div class="header-right">
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="#architecture" class="nav-hide-mobile">Architecture</a>
+            <a href="#capabilities" class="nav-hide-mobile">Capabilities</a>
+            <a href="#approach" class="nav-hide-mobile">Approach</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Toggle light/dark mode"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main>
-      <section class="site-shell landing" id="home" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Independent software company</p>
-          <h1 id="hero-title" class="hero-brand">
-            <img src="assets/images/favicon.png?v=0ebd5ac2" alt="" width="72" height="72">
-            <span>Pandaware</span>
-          </h1>
-          <div class="hero-lede">
-            <p>Practical software, automation, and focused tools for real workflows.</p>
-            <p>We build useful systems with thoughtful product design and disciplined engineering.</p>
-          </div>
+    <main id="main-content">
+      <section class="shell hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Agentic Checkout &amp; MCP 2.0 Engineering</p>
+        <h1 id="hero-title">Infrastructure for agentic checkout.</h1>
+        <p class="hero-lede">
+          Pandaware LLC builds the protocols, merchant integrations, security guardrails, and
+          testing pipelines that let AI agents discover products, authorize spend, and complete
+          payments reliably.
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="mailto:contact@pandaware.us">contact@pandaware.us</a>
+          <a class="text-link" href="#architecture">View checkout flow &darr;</a>
+        </div>
+      </section>
 
-          <article class="project-summary" id="project" aria-labelledby="proteinmate-title">
-            <div class="project-heading">
-              <picture class="project-icon">
-                <source
-                  media="(prefers-color-scheme: dark)"
-                  srcset="assets/images/proteinmate/icon-dark.png"
-                >
-                <img
-                  src="assets/images/proteinmate/icon-light.png"
-                  alt=""
-                  width="56"
-                  height="56"
-                >
-              </picture>
-              <div>
-                <p class="project-kicker">Pandaware project</p>
-                <h2 id="proteinmate-title">ProteinMate</h2>
-              </div>
-            </div>
-            <p class="project-description">
-              Track protein and calories across iPhone, iPad, and Apple Watch with Apple Health,
-              widgets, and reusable food templates.
-            </p>
-            <div class="project-actions">
-              <a class="button button-primary" href="https://proteinmate.app">Visit ProteinMate</a>
-              <a
-                class="app-store-badge-link"
-                href="https://apps.apple.com/app/id6803874677"
-                aria-label="Download ProteinMate on the App Store"
-              >
-                <img
-                  class="app-store-badge"
-                  src="assets/images/proteinmate/download-on-the-app-store-badge.svg"
-                  alt="Download on the App Store"
-                  width="135"
-                  height="40"
-                >
-              </a>
-            </div>
-          </article>
+      <section class="shell section" id="architecture" aria-labelledby="architecture-title">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">00 / Reference Flow</p>
+            <h2 class="section-title" id="architecture-title">End-to-end transaction control</h2>
+          </div>
+          <p class="section-intro">
+            Autonomous purchasing breaks when authorization, tool schemas, or merchant endpoints
+            are loosely coupled. Every layer is constrained, verifiable, and tested before real
+            funds move.
+          </p>
         </div>
 
-        <fieldset class="shot-picker">
-          <legend class="visually-hidden">ProteinMate app screens</legend>
-          <input class="shot-input" type="radio" name="screen" id="shot-today" checked>
-          <input class="shot-input" type="radio" name="screen" id="shot-settings">
-          <input class="shot-input" type="radio" name="screen" id="shot-watch">
-          <input class="shot-input" type="radio" name="screen" id="shot-complication">
+        <div class="schematic-frame">
+          <svg
+            class="schematic-svg"
+            viewBox="0 0 920 230"
+            role="img"
+            aria-labelledby="schematic-label schematic-desc"
+          >
+            <title id="schematic-label">Agentic checkout flow schematic</title>
+            <desc id="schematic-desc">
+              Four-stage flow from User Intent through Agent and MCP 2.0, Security and Testing,
+              and Merchant Checkout, with a dashed verification loop returning receipts and audit
+              signals back to the user.
+            </desc>
 
-          <div class="shot-tabs" aria-label="Choose a ProteinMate screen">
-            <label for="shot-today">Today</label>
-            <label for="shot-settings">Settings</label>
-            <label for="shot-watch">Apple Watch</label>
-            <label for="shot-complication">Watch complication</label>
+            <defs>
+              <marker
+                id="arrow"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto-start-reverse"
+              >
+                <path class="marker-stroke" d="M 1 1 L 9 5 L 1 9"/>
+              </marker>
+              <marker
+                id="arrow-faint"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto-start-reverse"
+              >
+                <path class="marker-stroke-faint" d="M 1 1 L 9 5 L 1 9"/>
+              </marker>
+            </defs>
+
+            <!-- Connectors -->
+            <line class="connector" x1="202" y1="88" x2="236" y2="88" marker-end="url(#arrow)"/>
+            <line class="connector" x1="438" y1="88" x2="472" y2="88" marker-end="url(#arrow)"/>
+            <line class="connector" x1="674" y1="88" x2="708" y2="88" marker-end="url(#arrow)"/>
+
+            <!-- Dashed feedback / audit return path -->
+            <path
+              class="connector-dashed"
+              d="M 809 144 L 809 190 L 101 190 L 101 148"
+              marker-end="url(#arrow-faint)"
+            />
+            <text class="label-edge" x="455" y="182" text-anchor="middle">
+              SIGNED RECEIPT &middot; AUDIT LOG &middot; RECONCILIATION
+            </text>
+
+            <!-- Node 01: User / Intent -->
+            <g>
+              <rect class="node-box" x="10" y="32" width="192" height="112" rx="4"/>
+              <text class="label-index" x="28" y="60">01 / INTENT</text>
+              <text class="label-title" x="28" y="88">User &amp; Mandate</text>
+              <text class="label-sub" x="28" y="110">Scoped budget, rules,</text>
+              <text class="label-sub" x="28" y="126">delegated approval</text>
+            </g>
+
+            <!-- Node 02: Agent / MCP 2.0 -->
+            <g>
+              <rect class="node-box" x="246" y="32" width="192" height="112" rx="4"/>
+              <text class="label-index" x="264" y="60">02 / PROTOCOL</text>
+              <text class="label-title" x="264" y="88">Agent &amp; MCP 2.0</text>
+              <text class="label-sub" x="264" y="110">Structured catalog,</text>
+              <text class="label-sub" x="264" y="126">typed cart &amp; tool calls</text>
+            </g>
+
+            <!-- Node 03: Security & Testing -->
+            <g>
+              <rect class="node-box" x="482" y="32" width="192" height="112" rx="4"/>
+              <text class="label-index" x="500" y="60">03 / GUARDRAILS</text>
+              <text class="label-title" x="500" y="88">Security &amp; Testing</text>
+              <text class="label-sub" x="500" y="110">Policy checks, sandbox</text>
+              <text class="label-sub" x="500" y="126">replay &amp; threat tests</text>
+            </g>
+
+            <!-- Node 04: Merchant Checkout -->
+            <g>
+              <rect class="node-box" x="718" y="32" width="192" height="112" rx="4"/>
+              <text class="label-index" x="736" y="60">04 / SETTLEMENT</text>
+              <text class="label-title" x="736" y="88">Merchant Checkout</text>
+              <text class="label-sub" x="736" y="110">Verified payment,</text>
+              <text class="label-sub" x="736" y="126">idempotent order</text>
+            </g>
+          </svg>
+
+          <div class="schematic-legend">
+            <div class="legend-item">
+              <span class="legend-index">01</span>
+              <h3 class="legend-title">Mandated scope</h3>
+              <p class="legend-desc">Clear spend limits, merchant allowlists, and explicit user consent before execution.</p>
+            </div>
+            <div class="legend-item">
+              <span class="legend-index">02</span>
+              <h3 class="legend-title">MCP 2.0 interfaces</h3>
+              <p class="legend-desc">Typed tool contracts for product lookup, pricing verification, and cart assembly.</p>
+            </div>
+            <div class="legend-item">
+              <span class="legend-index">03</span>
+              <h3 class="legend-title">Hardened verification</h3>
+              <p class="legend-desc">Automated prompt-injection, auth-boundary, and failure-mode testing.</p>
+            </div>
+            <div class="legend-item">
+              <span class="legend-index">04</span>
+              <h3 class="legend-title">Idempotent settlement</h3>
+              <p class="legend-desc">Reliable payment execution with traceable receipts and clean rollback paths.</p>
+            </div>
           </div>
+        </div>
+      </section>
 
-          <div class="shot-stage">
-            <div class="shot-arrows shot-arrows-today">
-              <label class="shot-arrow shot-arrow-previous" for="shot-complication">
-                <span class="visually-hidden">Show previous screenshot: Watch complication</span>
-              </label>
-              <label class="shot-arrow shot-arrow-next" for="shot-settings">
-                <span class="visually-hidden">Show next screenshot: Settings</span>
-              </label>
-            </div>
-            <div class="shot-arrows shot-arrows-settings">
-              <label class="shot-arrow shot-arrow-previous" for="shot-today">
-                <span class="visually-hidden">Show previous screenshot: Today</span>
-              </label>
-              <label class="shot-arrow shot-arrow-next" for="shot-watch">
-                <span class="visually-hidden">Show next screenshot: Apple Watch</span>
-              </label>
-            </div>
-            <div class="shot-arrows shot-arrows-watch">
-              <label class="shot-arrow shot-arrow-previous" for="shot-settings">
-                <span class="visually-hidden">Show previous screenshot: Settings</span>
-              </label>
-              <label class="shot-arrow shot-arrow-next" for="shot-complication">
-                <span class="visually-hidden">Show next screenshot: Watch complication</span>
-              </label>
-            </div>
-            <div class="shot-arrows shot-arrows-complication">
-              <label class="shot-arrow shot-arrow-previous" for="shot-watch">
-                <span class="visually-hidden">Show previous screenshot: Apple Watch</span>
-              </label>
-              <label class="shot-arrow shot-arrow-next" for="shot-today">
-                <span class="visually-hidden">Show next screenshot: Today</span>
-              </label>
-            </div>
-
-            <figure class="shot-panel shot-panel-today">
-              <img
-                src="assets/images/proteinmate/today.jpeg"
-                alt="ProteinMate Today dashboard with calorie and protein progress rings, an add button, and bottom navigation."
-                width="360"
-                height="780"
-              >
-              <figcaption>Today · daily dashboard</figcaption>
-            </figure>
-
-            <figure class="shot-panel shot-panel-settings">
-              <img
-                src="assets/images/proteinmate/settings.jpeg"
-                alt="ProteinMate Settings screen with active protein and calorie goal controls."
-                width="360"
-                height="780"
-              >
-              <figcaption>Settings</figcaption>
-            </figure>
-
-            <figure class="shot-panel shot-panel-watch">
-              <img
-                src="assets/images/proteinmate/watch.jpeg"
-                alt="ProteinMate Apple Watch Today screen showing calorie and protein rings and current values."
-                width="360"
-                height="780"
-              >
-              <figcaption>Apple Watch · Today</figcaption>
-            </figure>
-
-            <figure class="shot-panel shot-panel-complication">
-              <img
-                src="assets/images/proteinmate/watch-complication.jpeg"
-                alt="Apple Watch face with ProteinMate calorie and protein progress complications."
-                width="360"
-                height="780"
-              >
-              <figcaption>Apple Watch · complication</figcaption>
-            </figure>
+      <section class="shell section" id="capabilities" aria-labelledby="capabilities-title">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">01 / Capabilities</p>
+            <h2 class="section-title" id="capabilities-title">What we build and support</h2>
           </div>
-        </fieldset>
+          <p class="section-intro">
+            Focused engineering across the full stack of agentic commerce — from protocol design
+            and merchant readiness to MCP 2.0 deployment and security verification.
+          </p>
+        </div>
+
+        <ol class="capability-list">
+          <li class="capability-row">
+            <span class="capability-num">01</span>
+            <h3 class="capability-name">Agentic checkout infrastructure</h3>
+            <p class="capability-desc">
+              Design and implementation of SDKs, protocol adapters, and payment orchestration
+              layers built for both autonomous and human-in-the-loop transactions.
+            </p>
+          </li>
+          <li class="capability-row">
+            <span class="capability-num">02</span>
+            <h3 class="capability-name">Merchant &amp; e-commerce integration</h3>
+            <p class="capability-desc">
+              Helping online merchants accept AI agent payments cleanly — structured product
+              feeds, deterministic checkout endpoints, authentication handling, and order webhooks.
+            </p>
+          </li>
+          <li class="capability-row">
+            <span class="capability-num">03</span>
+            <h3 class="capability-name">MCP 2.0 setup, security &amp; testing</h3>
+            <p class="capability-desc">
+              End-to-end Model Context Protocol 2.0 architecture, least-privilege authorization,
+              adversarial security review, and automated end-to-end regression suites.
+            </p>
+          </li>
+          <li class="capability-row">
+            <span class="capability-num">04</span>
+            <h3 class="capability-name">Advisory &amp; build engineering</h3>
+            <p class="capability-desc">
+              Hands-on technical direction, CI/CD release automation, and pragmatic reviews for
+              teams bringing agentic checkout into production.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="shell section" id="approach" aria-labelledby="principles-title">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">02 / Approach</p>
+            <h2 class="section-title" id="principles-title">Disciplined by default</h2>
+          </div>
+          <p class="section-intro">
+            Payments leave no room for hand-waving. We keep systems small, legible, and auditable.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle">
+            <h3>Deterministic guardrails</h3>
+            <p>
+              Model output is never trusted with unrestricted payment authority. Limits, schemas,
+              and state transitions are enforced outside the model.
+            </p>
+          </div>
+          <div class="principle">
+            <h3>Interoperable standards</h3>
+            <p>
+              Built around open specifications like MCP 2.0 so merchants and agent builders avoid
+              brittle, one-off glue code and vendor lock-in.
+            </p>
+          </div>
+          <div class="principle">
+            <h3>Tested under failure</h3>
+            <p>
+              Retries, partial checkouts, auth challenges, and adversarial prompts are exercised
+              continuously before transactions hit production.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="shell section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-block">
+          <div>
+            <p class="eyebrow">03 / Contact</p>
+            <h2 id="contact-title">Working on agentic checkout?</h2>
+            <p>
+              Reach out directly by email — no forms, no trackers. Tell us what you are building
+              and where we can help.
+            </p>
+          </div>
+          <a class="button button-primary" href="mailto:contact@pandaware.us">contact@pandaware.us</a>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="site-shell footer-inner">
-        <span>© 2026 Pandaware LLC</span>
-        <span class="footer-tagline">Software · automation · focused tools</span>
+      <div class="shell footer-grid">
+        <div>
+          <p class="footer-entity">Pandaware LLC</p>
+          <address class="footer-address">
+            30 N Gould St Ste N<br>
+            Sheridan, WY 82801<br>
+            United States
+          </address>
+        </div>
+
         <nav class="footer-links" aria-label="Footer navigation">
-          <a href="https://proteinmate.app">ProteinMate</a>
           <a href="mailto:contact@pandaware.us">contact@pandaware.us</a>
+          <a href="proteinmate/">ProteinMate</a>
         </nav>
+
+        <div class="footer-meta">
+          <p class="footer-note">&copy; 2026 Pandaware LLC</p>
+          <p class="footer-note">Wyoming, USA</p>
+        </div>
       </div>
     </footer>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        var root = document.documentElement;
+        var mql = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+        function isDarkActive() {
+          var current = root.getAttribute("data-theme");
+          return current === "dark" || (!current && mql && mql.matches);
+        }
+
+        function syncMetaAndA11y() {
+          var dark = isDarkActive();
+          btn.setAttribute("aria-pressed", dark ? "true" : "false");
+          btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+          if (root.hasAttribute("data-theme")) {
+            var hex = dark ? "#000000" : "#ffffff";
+            var metas = document.querySelectorAll('meta[name="theme-color"]');
+            for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", hex);
+          }
+        }
+
+        syncMetaAndA11y();
+        if (mql && mql.addEventListener) mql.addEventListener("change", syncMetaAndA11y);
+
+        btn.addEventListener("click", function () {
+          var next = isDarkActive() ? "light" : "dark";
+          root.setAttribute("data-theme", next);
+          try {
+            localStorage.setItem("pandaware-theme", next);
+          } catch (_) {}
+          syncMetaAndA11y();
+        });
+      })();
+    </script>
   </body>
 </html>

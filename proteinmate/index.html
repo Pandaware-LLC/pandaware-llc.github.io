@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <meta
+      name="description"
+      content="ProteinMate — a Pandaware LLC app for tracking protein and calories across iPhone, iPad, and Apple Watch."
+    >
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Pandaware LLC">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-itunes-app" content="app-id=6803874677">
+    <link rel="canonical" href="https://pandaware.us/proteinmate/">
+
+    <!-- Icons -->
+    <link rel="icon" href="../assets/images/favicon.png?v=0ebd5ac2" type="image/png" sizes="256x256">
+    <link rel="apple-touch-icon" href="../assets/images/proteinmate/icon-light.png">
+
+    <!-- Open Graph & Twitter Card -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pandaware LLC">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://pandaware.us/proteinmate/">
+    <meta property="og:title" content="ProteinMate — Pandaware LLC">
+    <meta
+      property="og:description"
+      content="Track protein and calories across iPhone, iPad, and Apple Watch with Apple Health, widgets, and reusable food templates."
+    >
+    <meta property="og:image" content="https://pandaware.us/assets/images/favicon.png?v=0ebd5ac2">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="256">
+    <meta property="og:image:height" content="256">
+    <meta property="og:image:alt" content="Pandaware LLC panda logo">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="ProteinMate — Pandaware LLC">
+    <meta
+      name="twitter:description"
+      content="Track protein and calories across iPhone, iPad, and Apple Watch with Apple Health, widgets, and reusable food templates."
+    >
+    <meta name="twitter:image" content="https://pandaware.us/assets/images/favicon.png?v=0ebd5ac2">
+
+    <!-- Preloaded self-hosted variable fonts -->
+    <link rel="preload" href="../assets/fonts/geist/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/geist/GeistMono-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("pandaware-theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.setAttribute("data-theme", saved);
+            var hex = saved === "dark" ? "#000000" : "#ffffff";
+            var metas = document.querySelectorAll('meta[name="theme-color"]');
+            for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", hex);
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../styles.css">
+    <title>ProteinMate — Pandaware LLC</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "ProteinMate",
+        "operatingSystem": "iOS, iPadOS, watchOS",
+        "applicationCategory": "HealthApplication",
+        "url": "https://proteinmate.app",
+        "installUrl": "https://apps.apple.com/app/id6803874677",
+        "description": "Track protein and calories across iPhone, iPad, and Apple Watch with Apple Health, widgets, and reusable food templates.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Pandaware LLC",
+          "url": "https://pandaware.us/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../" aria-label="Pandaware LLC home">
+          <img
+            class="brand-icon"
+            src="../assets/images/favicon.png?v=0ebd5ac2"
+            alt=""
+            width="28"
+            height="28"
+          >
+          <span>Pandaware LLC</span>
+        </a>
+
+        <div class="header-right">
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="../">Home</a>
+            <a href="mailto:contact@pandaware.us">Contact</a>
+          </nav>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle color theme"
+            title="Toggle light/dark mode"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="shell pm-hero" aria-labelledby="proteinmate-title">
+        <div>
+          <a class="back-link" href="../">&larr; Pandaware LLC</a>
+
+          <div class="pm-heading">
+            <div class="pm-icon">
+              <img
+                class="pm-icon-light"
+                src="../assets/images/proteinmate/icon-light.png"
+                alt="ProteinMate app icon"
+                width="64"
+                height="64"
+              >
+              <img
+                class="pm-icon-dark"
+                src="../assets/images/proteinmate/icon-dark.png"
+                alt="ProteinMate app icon"
+                width="64"
+                height="64"
+              >
+            </div>
+            <div>
+              <p class="eyebrow pm-eyebrow">Pandaware Product</p>
+              <h1 id="proteinmate-title">ProteinMate</h1>
+            </div>
+          </div>
+
+          <p class="pm-lede">
+            Track protein and calories across iPhone, iPad, and Apple Watch with Apple Health,
+            widgets, and reusable food templates.
+          </p>
+
+          <div class="actions">
+            <a class="button button-primary" href="https://proteinmate.app" rel="noopener">Visit proteinmate.app</a>
+            <a
+              class="pm-badge-link"
+              href="https://apps.apple.com/app/id6803874677"
+              rel="noopener"
+              aria-label="Download ProteinMate on the App Store"
+            >
+              <img
+                src="../assets/images/proteinmate/download-on-the-app-store-badge.svg"
+                alt="Download on the App Store"
+                width="135"
+                height="40"
+              >
+            </a>
+          </div>
+        </div>
+
+        <fieldset class="shot-picker">
+          <legend class="visually-hidden">ProteinMate app screens</legend>
+          <input class="shot-input" type="radio" name="screen" id="shot-today" checked>
+          <input class="shot-input" type="radio" name="screen" id="shot-settings">
+          <input class="shot-input" type="radio" name="screen" id="shot-watch">
+          <input class="shot-input" type="radio" name="screen" id="shot-complication">
+
+          <div class="shot-tabs" aria-label="Choose a ProteinMate screen">
+            <label for="shot-today">Today</label>
+            <label for="shot-settings">Settings</label>
+            <label for="shot-watch">Watch</label>
+            <label for="shot-complication">Complication</label>
+          </div>
+
+          <div class="shot-stage">
+            <figure class="shot-panel shot-panel-today">
+              <img
+                src="../assets/images/proteinmate/today.jpeg"
+                alt="ProteinMate Today dashboard with calorie and protein progress rings, an add button, and bottom navigation."
+                width="359"
+                height="782"
+              >
+              <figcaption>Today &middot; daily dashboard</figcaption>
+            </figure>
+
+            <figure class="shot-panel shot-panel-settings">
+              <img
+                src="../assets/images/proteinmate/settings.jpeg"
+                alt="ProteinMate Settings screen with active protein and calorie goal controls."
+                width="359"
+                height="782"
+                loading="lazy"
+              >
+              <figcaption>Settings &middot; daily goals</figcaption>
+            </figure>
+
+            <figure class="shot-panel shot-panel-watch">
+              <img
+                src="../assets/images/proteinmate/watch.jpeg"
+                alt="ProteinMate Apple Watch Today screen showing calorie and protein rings and current values."
+                width="360"
+                height="428"
+                loading="lazy"
+              >
+              <figcaption>Apple Watch &middot; Today</figcaption>
+            </figure>
+
+            <figure class="shot-panel shot-panel-complication">
+              <img
+                src="../assets/images/proteinmate/watch-complication.jpeg"
+                alt="Apple Watch face with ProteinMate calorie and protein progress complications."
+                width="360"
+                height="428"
+                loading="lazy"
+              >
+              <figcaption>Apple Watch &middot; complication</figcaption>
+            </figure>
+          </div>
+        </fieldset>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-grid">
+        <div>
+          <p class="footer-entity">Pandaware LLC</p>
+          <address class="footer-address">
+            30 N Gould St Ste N<br>
+            Sheridan, WY 82801<br>
+            United States
+          </address>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="mailto:contact@pandaware.us">contact@pandaware.us</a>
+          <a href="../">Agentic Checkout</a>
+        </nav>
+
+        <div class="footer-meta">
+          <p class="footer-note">&copy; 2026 Pandaware LLC</p>
+          <p class="footer-note">Wyoming, USA</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var btn = document.getElementById("theme-toggle");
+        if (!btn) return;
+        var root = document.documentElement;
+        var mql = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+        function isDarkActive() {
+          var current = root.getAttribute("data-theme");
+          return current === "dark" || (!current && mql && mql.matches);
+        }
+
+        function syncMetaAndA11y() {
+          var dark = isDarkActive();
+          btn.setAttribute("aria-pressed", dark ? "true" : "false");
+          btn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+          if (root.hasAttribute("data-theme")) {
+            var hex = dark ? "#000000" : "#ffffff";
+            var metas = document.querySelectorAll('meta[name="theme-color"]');
+            for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", hex);
+          }
+        }
+
+        syncMetaAndA11y();
+        if (mql && mql.addEventListener) mql.addEventListener("change", syncMetaAndA11y);
+
+        btn.addEventListener("click", function () {
+          var next = isDarkActive() ? "light" : "dark";
+          root.setAttribute("data-theme", next);
+          try {
+            localStorage.setItem("pandaware-theme", next);
+          } catch (_) {}
+          syncMetaAndA11y();
+        });
+      })();
+    </script>
+  </body>
+</html>
