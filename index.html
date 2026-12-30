@@ -155,7 +155,7 @@
 
         <div class="schematic-frame">
           <svg
-            class="schematic-svg"
+            class="schematic-svg schematic-svg-horizontal"
             viewBox="0 0 920 230"
             role="img"
             aria-labelledby="schematic-label schematic-desc"
@@ -241,6 +241,103 @@
               <text class="label-title" x="734" y="88">Merchant Gets Paid</text>
               <text class="label-sub" x="734" y="110">Completes the order</text>
               <text class="label-sub" x="734" y="126">with no double-charge</text>
+            </g>
+          </svg>
+
+          <svg
+            class="schematic-svg schematic-svg-vertical"
+            viewBox="0 0 360 532"
+            role="img"
+            aria-labelledby="schematic-label-v schematic-desc-v"
+          >
+            <title id="schematic-label-v">How an AI-assisted purchase works</title>
+            <desc id="schematic-desc-v">
+              Four simple steps stacked vertically: 1. Customer sets the rules and budget. 2. AI
+              assistant finds the item and checks the price. 3. Independent safety check confirms
+              budget, store, and approval. 4. Merchant gets paid cleanly and a receipt goes back
+              to the customer.
+            </desc>
+
+            <defs>
+              <marker
+                id="arrow-v"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="6"
+                markerHeight="6"
+                orient="auto-start-reverse"
+              >
+                <path class="marker-stroke" d="M 1 1 L 9 5 L 1 9"/>
+              </marker>
+              <marker
+                id="arrow-faint-v"
+                viewBox="0 0 10 10"
+                refX="8"
+                refY="5"
+                markerWidth="5.5"
+                markerHeight="5.5"
+                orient="auto-start-reverse"
+              >
+                <path class="marker-stroke-faint" d="M 1 1 L 9 5 L 1 9"/>
+              </marker>
+            </defs>
+
+            <!-- Vertical connectors -->
+            <line class="connector" x1="149" y1="110" x2="149" y2="144" marker-end="url(#arrow-v)"/>
+            <line class="connector" x1="149" y1="246" x2="149" y2="280" marker-end="url(#arrow-v)"/>
+            <line class="connector" x1="149" y1="382" x2="149" y2="416" marker-end="url(#arrow-v)"/>
+
+            <!-- Dashed feedback / receipt return path -->
+            <path
+              class="connector-dashed"
+              d="M 286 469 L 322 469 L 322 61 L 290 61"
+              marker-end="url(#arrow-faint-v)"
+            />
+            <text
+              class="label-edge"
+              x="340"
+              y="265"
+              text-anchor="middle"
+              transform="rotate(90 340 265)"
+            >
+              CLEAR RECEIPT &middot; FULL RECORD &middot; EASY TO AUDIT
+            </text>
+
+            <!-- Step 01 -->
+            <g>
+              <rect class="node-box" x="12" y="12" width="274" height="98" rx="4"/>
+              <text class="label-index" x="30" y="36">STEP 01</text>
+              <text class="label-title" x="30" y="60">Customer Sets Rules</text>
+              <text class="label-sub" x="30" y="79">Sets a spending limit</text>
+              <text class="label-sub" x="30" y="95">and approved stores</text>
+            </g>
+
+            <!-- Step 02 -->
+            <g>
+              <rect class="node-box" x="12" y="148" width="274" height="98" rx="4"/>
+              <text class="label-index" x="30" y="172">STEP 02</text>
+              <text class="label-title" x="30" y="196">AI Assistant Shops</text>
+              <text class="label-sub" x="30" y="215">Finds the right item</text>
+              <text class="label-sub" x="30" y="231">and checks live price</text>
+            </g>
+
+            <!-- Step 03 -->
+            <g>
+              <rect class="node-box" x="12" y="284" width="274" height="98" rx="4"/>
+              <text class="label-index" x="30" y="308">STEP 03</text>
+              <text class="label-title" x="30" y="332">Safety &amp; Rule Check</text>
+              <text class="label-sub" x="30" y="351">Confirms budget, store,</text>
+              <text class="label-sub" x="30" y="367">and customer approval</text>
+            </g>
+
+            <!-- Step 04 -->
+            <g>
+              <rect class="node-box" x="12" y="420" width="274" height="98" rx="4"/>
+              <text class="label-index" x="30" y="444">STEP 04</text>
+              <text class="label-title" x="30" y="468">Merchant Gets Paid</text>
+              <text class="label-sub" x="30" y="487">Completes the order</text>
+              <text class="label-sub" x="30" y="503">with no double-charge</text>
             </g>
           </svg>
 
